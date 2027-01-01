@@ -1,12 +1,12 @@
 {
   "name": "github.com/aakshintala/fiber-lightpanda",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "fiber": "0.0.0",
   "api": 1,
   "binaries": {
-    "darwin-arm64": { "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.1/lightpanda-aarch64-macos", "sha256": "d4b66ac8484f49d7a49e05b6f9342716c747129527fcbe8ffe36679ffa18dd60" },
-    "darwin-x64": { "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.1/lightpanda-x86_64-macos", "sha256": "1fcca0ae7684f470780de611a56e9a8ea612d5ff21e37dbb48905ebac5b918a7" },
-    "linux-arm64": { "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.1/lightpanda-aarch64-linux", "sha256": "392ba370c12d9f045c36c1477db8b3e2985942c89532732ef8d1610057db7d5c" },
-    "linux-x64": { "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.1/lightpanda-x86_64-linux", "sha256": "551747e35c51ba107b5d5277eca4b48e077b2a3b40f09a047bf6670448bc35fd" }
+    "darwin-arm64": { "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.12/lightpanda-aarch64-macos", "sha256": "4d7687c0ef47dc4e3c14dec19c205551056e89fdd947908d7e1445c4c3f409ec" },
+    "darwin-x64": { "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.12/lightpanda-x86_64-macos", "sha256": "e10a8b5ce7ed77fb02b0061bdda01a614752b8ac3c79b486b7883c6529a0f610" },
+    "linux-arm64": { "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.12/lightpanda-aarch64-linux", "sha256": "5f2032e915e9793f12a0c197d60e78853784061b4fd1913f0ea212ad4c07b274" },
+    "linux-x64": { "url": "https://github.com/lightpanda-io/browser/releases/download/1.0.12/lightpanda-x86_64-linux", "sha256": "a7b96c2317f02e88c268587a1907834b88dcb89705d402bdd8928620202cb060" }
   }
 }
