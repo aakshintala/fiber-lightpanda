@@ -12,7 +12,7 @@ The install downloads the Lightpanda binary for your platform and checks its sha
 
 - This extension's own code is MIT (`LICENSE`).
 - Lightpanda is licensed AGPL-3.0. This repository holds no Lightpanda code and never commits the binary.
-- `extension.json` pins Lightpanda 1.0.1 and, for each of Fiber's four platforms, the URL of the binary on Lightpanda's own releases page (`https://github.com/lightpanda-io/browser/releases/download/1.0.1/`) with its sha256. Lightpanda publishes no checksum files, so the hashes were computed from the downloaded assets. Fiber downloads only the binary for the platform it runs on and refuses one whose hash differs.
+- `extension.json` pins Lightpanda 1.0.12 and, for each of Fiber's four platforms, the URL of the binary on Lightpanda's own releases page (`https://github.com/lightpanda-io/browser/releases/download/1.0.12/`) with its sha256. Lightpanda publishes no checksum files, so the hashes were computed from the downloaded assets. Fiber downloads only the binary for the platform it runs on and refuses one whose hash differs.
 
 | Fiber platform | Lightpanda asset |
 |---|---|
@@ -40,8 +40,10 @@ Five cases script `host.exec`: the rendered Markdown comes back as the result, t
 
 ## Live check
 
+Last run with Lightpanda 1.0.1, not yet repeated with 1.0.12.
+
 - Date: 2026-10-18, linux x86_64.
-- Binary: the one `fiber extension install` put in a clean `FIBER_HOME` (sha256 `551747e3...bac5b918a7` matches the manifest's `linux-x64`).
+- Binary: the one `fiber extension install` put in a clean `FIBER_HOME` (sha256 `551747e3...bac5b918a7` matched the manifest's `linux-x64` at the time).
 - Command: `LIGHTPANDA_DISABLE_TELEMETRY=true bin/fiber-lightpanda fetch --dump markdown --wait-until networkidle --terminate-ms 60000 --dump-max-bytes 1048576 --block-private-networks https://hn.algolia.com/`
 - Result: exit 0 in about 2 s, 19,824 characters of Markdown with 30 stories. First story: `[Stephen Hawking has died](https://news.ycombinator.com/item?id=16582136)`, 6015 points.
 - For comparison, the page's raw HTML is 2,383 bytes with no stories, and Fiber's `web_fetch` measured 298 characters and no stories on this page (Fiber ticket 1293).
