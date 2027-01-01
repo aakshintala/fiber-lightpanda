@@ -40,10 +40,9 @@ Five cases script `host.exec`: the rendered Markdown comes back as the result, t
 
 ## Live check
 
-Last run with Lightpanda 1.0.1, not yet repeated with 1.0.12.
-
-- Date: 2026-10-18, linux x86_64.
-- Binary: the one `fiber extension install` put in a clean `FIBER_HOME` (sha256 `551747e3...bac5b918a7` matched the manifest's `linux-x64` at the time).
-- Command: `LIGHTPANDA_DISABLE_TELEMETRY=true bin/fiber-lightpanda fetch --dump markdown --wait-until networkidle --terminate-ms 60000 --dump-max-bytes 1048576 --block-private-networks https://hn.algolia.com/`
-- Result: exit 0 in about 2 s, 19,824 characters of Markdown with 30 stories. First story: `[Stephen Hawking has died](https://news.ycombinator.com/item?id=16582136)`, 6015 points.
-- For comparison, the page's raw HTML is 2,383 bytes with no stories, and Fiber's `web_fetch` measured 298 characters and no stories on this page (Fiber ticket 1293).
+- Date: 2027-01-01, linux x86_64, Lightpanda 1.0.12.
+- Binary: downloaded from the manifest's `linux-x64` URL, its sha256 equal to the manifest's, and run directly in a sandbox, not through `fiber extension install`.
+- Command: `LIGHTPANDA_DISABLE_TELEMETRY=true lightpanda fetch --dump markdown --wait-until networkidle --terminate-ms 60000 --dump-max-bytes 1048576 --block-private-networks https://hn.algolia.com/`
+- Result: exit 0 in about 2 s, 20,203 characters of Markdown with 30 stories. First story: `[Stephen Hawking has died](https://news.ycombinator.com/item?id=16582136)`, 6015 points.
+- Five more pages also exited 0 with their content: `example.com`, `quotes.toscrape.com/js/`, `react.dev/learn`, Wikipedia's Markdown article and MDN's JavaScript page.
+- For comparison, measured on 2026-10-18, the page's raw HTML is 2,383 bytes with no stories, and Fiber's `web_fetch` measured 298 characters and no stories on this page (Fiber ticket 1293).
